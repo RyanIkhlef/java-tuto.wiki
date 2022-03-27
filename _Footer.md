@@ -1,1 +1,0 @@
-[Suivant](https://github.com/RyanIkhlef/java-tuto/wiki/1.-Installation-de-ton-environnement)
